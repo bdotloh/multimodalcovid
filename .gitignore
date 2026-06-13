@@ -1,0 +1,26 @@
+.DS_Store
+.Rhistory
+.Rproj.user/
+*.Rproj
+
+# Historical experiments retained locally but not in the clean repository.
+/archive/
+/v1/
+/v2/
+/v3/
+/BVAR/
+/raw_data/
+/related-works/
+
+# Large source/reference files at the old project root.
+/*.pptx
+/*.pdf
+/multimodalcovid.csv
+
+# Reproducible generated fold-level outputs (9,000+ CSV files).
+/data/generated/cv_forecasts_VAR/
+/data/generated/cv_true_casecounts/
+
+# Private input data. Keep these locally; never commit them to the public repo.
+/data/processed/master_dataset.csv
+/data/private/
